@@ -1,0 +1,38 @@
+@import "tailwindcss";
+/* Styles personnalisés */
+@layer components {
+
+    /* Labels */
+    .form-label {
+        display: block;
+        color: #604734;
+        font-weight: bold;
+        margin-bottom: 6px;
+    }
+
+    /* Champs du formulaire */
+    .form-input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #F6D8D6;
+        border-radius: 6px;
+        margin-bottom: 15px;
+        font-size: 15px;
+        background-color: #F6D8D6;
+        color: #604734;
+        transition: 0.3s;
+    }
+
+    /* Effet focus */
+    .form-input:focus {
+        outline: 2px solid #120f0e;
+        border-color: #604734;
+        background-color: #FFFFFF;
+    }
+
+    /* Effet hover */
+    .form-input:hover {
+        background-color: #EB9CA9;
+        border-color: #EB9CA9;
+    }
+}

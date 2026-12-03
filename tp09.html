@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP 8 - Inscription</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Arrière-plan de la page */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            background-color: #FFFFFF;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Conteneur principal */
+        main {
+            width: 460px;
+            max-width: 100%;
+            padding: 20px;
+            background-color: #604734;
+            border-radius: 12px;
+        }
+
+        /* Formulaire */
+        form {
+            background-color: #FFF4E6;
+            padding: 25px 20px;
+            border: 2px solid #FFF4E6;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(96, 71, 52, 0.12);
+        }
+
+        /* Titre */
+        h1 {
+            color: #604734;
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+
+        /* Labels */
+        label {
+            display: block;
+            color: #604734;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        /* Champs du formulaire */
+        input[type="text"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #F6D8D6;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-size: 15px;
+            background-color: #F6D8D6;
+            color: #604734;
+            transition: 0.3s;
+        }
+
+        /* Effet focus */
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus {
+            outline: 2px solid #120f0e;
+            border-color: #604734;
+            background-color: #FFFFFF;
+        }
+
+        /* Effet hover sur les champs */
+        input[type="text"]:hover,
+        input[type="email"]:hover,
+        select:hover {
+            background-color: #EB9CA9;
+            border-color: #EB9CA9;
+        }
+
+        /* Modalité */
+        fieldset {
+            border: 1px solid #F6D8D6;
+            border-radius: 6px;
+            margin-top: 5px;
+            margin-bottom: 20px;
+            padding: 12px;
+            background-color: #F6D8D6;
+        }
+
+        legend {
+            color: #604734;
+            font-weight: bold;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 10px 0;
+            color: #604734;
+            font-weight: normal;
+        }
+
+        input[type="radio"] {
+            accent-color: #604734;
+        }
+
+        /* Bouton */
+        button {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #604734;
+            border-radius: 7px;
+            background-color: #604734;
+            color: #E6D2B9;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Effet hover sur le bouton */
+        button:hover {
+            background-color: #EB9CA9;
+            border-color: #EB9CA9;
+            color: #604734;
+            transform: scale(1.02);
+        }
+
+        /* Adaptation aux petits écrans */
+        @media (max-width: 500px) {
+            body {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main>
+
+        <form action="#" method="post">
+
+            <h1>Inscription à une formation</h1>
+
+            <!-- Nom -->
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <!-- Prénom -->
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" required>
+
+            <!-- E-mail -->
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Formation -->
+            <label for="formation">Formation</label>
+            <select id="formation" name="formation" required>
+                <option value="">Choisissez une formation</option>
+                <option value="html">HTML / CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="tailwind">Tailwind CSS</option>
+                <option value="bootstrap">Bootstrap</option>
+            </select>
+
+            <!-- Modalité -->
+            <fieldset>
+
+                <legend>Modalité</legend>
+
+                <label class="radio-option">
+                    <input type="radio" name="modalite" value="distance" checked>
+                    À distance
+                </label>
+
+                <label class="radio-option">
+                    <input type="radio" name="modalite" value="presentiel">
+                    En présentiel
+                </label>
+
+            </fieldset>
+
+            <!-- Bouton -->
+            <button type="submit">
+                S'inscrire
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
